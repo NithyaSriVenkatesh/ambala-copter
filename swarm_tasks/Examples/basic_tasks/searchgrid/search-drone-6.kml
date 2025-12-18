@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="281">
+        <Style id="284">
+            <LineStyle id="285">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>2</width>
+            </LineStyle>
+        </Style>
+        <Placemark id="283">
+            <styleUrl>#284</styleUrl>
+            <LineString id="282">
+                <altitudeMode>clampToGround</altitudeMode>
+                <coordinates>80.03433408202136,12.88946937973512,0.0 80.03894099427829,12.889469339203012,0.0</coordinates>
+            </LineString>
+        </Placemark>
+        <Placemark id="287">
+            <name>1</name>
+            <Point id="286">
+                <coordinates>80.03433408202136,12.88946937973512,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="289">
+            <name>2</name>
+            <Point id="288">
+                <coordinates>80.03586971944048,12.88946937523155,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="291">
+            <name>3</name>
+            <Point id="290">
+                <coordinates>80.0374053568595,12.889469361720852,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="293">
+            <name>4</name>
+            <Point id="292">
+                <coordinates>80.03894099427829,12.889469339203012,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>

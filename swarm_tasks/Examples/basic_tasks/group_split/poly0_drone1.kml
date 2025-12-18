@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document id="781">
+        <Style id="784">
+            <LineStyle id="785">
+                <color>ff0000ff</color>
+                <colorMode>normal</colorMode>
+                <width>3</width>
+            </LineStyle>
+        </Style>
+        <Style id="788">
+            <IconStyle id="790">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1.0</scale>
+                <heading>0</heading>
+                <Icon id="791">
+                    <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="789">
+                <color>ffff0000</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="794">
+            <IconStyle id="796">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1.0</scale>
+                <heading>0</heading>
+                <Icon id="797">
+                    <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="795">
+                <color>ffff0000</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="800">
+            <IconStyle id="802">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1.0</scale>
+                <heading>0</heading>
+                <Icon id="803">
+                    <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="801">
+                <color>ffff0000</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="806">
+            <IconStyle id="808">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1.0</scale>
+                <heading>0</heading>
+                <Icon id="809">
+                    <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="807">
+                <color>ffff0000</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="812">
+            <IconStyle id="814">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1.0</scale>
+                <heading>0</heading>
+                <Icon id="815">
+                    <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="813">
+                <color>ffff0000</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Style id="818">
+            <IconStyle id="820">
+                <color>ff00ffff</color>
+                <colorMode>normal</colorMode>
+                <scale>1.0</scale>
+                <heading>0</heading>
+                <Icon id="821">
+                    <href>http://maps.google.com/mapfiles/kml/pushpin/ylw-pushpin.png</href>
+                </Icon>
+            </IconStyle>
+            <LabelStyle id="819">
+                <color>ffff0000</color>
+                <colorMode>normal</colorMode>
+                <scale>1</scale>
+            </LabelStyle>
+        </Style>
+        <Placemark id="783">
+            <name>Drone path 1</name>
+            <styleUrl>#784</styleUrl>
+            <LineString id="782">
+                <altitudeMode>clampToGround</altitudeMode>
+                <coordinates>80.0479597182651,12.927425870658695,0.0 80.0479597182651,12.929456759204738,0.0 80.04848691602342,12.930702152119546,0.0 80.04848691602342,12.927471007551397,0.0 80.04901411378174,12.927516144444098,0.0 80.04901411378174,12.930711170570174,0.0</coordinates>
+            </LineString>
+        </Placemark>
+        <Placemark id="787">
+            <name>1</name>
+            <styleUrl>#788</styleUrl>
+            <Point id="786">
+                <coordinates>80.0479597182651,12.927425870658695,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="793">
+            <name>2</name>
+            <styleUrl>#794</styleUrl>
+            <Point id="792">
+                <coordinates>80.0479597182651,12.929456759204738,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="799">
+            <name>3</name>
+            <styleUrl>#800</styleUrl>
+            <Point id="798">
+                <coordinates>80.04848691602342,12.930702152119546,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="805">
+            <name>4</name>
+            <styleUrl>#806</styleUrl>
+            <Point id="804">
+                <coordinates>80.04848691602342,12.927471007551397,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="811">
+            <name>5</name>
+            <styleUrl>#812</styleUrl>
+            <Point id="810">
+                <coordinates>80.04901411378174,12.927516144444098,0.0</coordinates>
+            </Point>
+        </Placemark>
+        <Placemark id="817">
+            <name>6</name>
+            <styleUrl>#818</styleUrl>
+            <Point id="816">
+                <coordinates>80.04901411378174,12.930711170570174,0.0</coordinates>
+            </Point>
+        </Placemark>
+    </Document>
+</kml>
